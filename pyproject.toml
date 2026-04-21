@@ -13,7 +13,7 @@ uvicorn = { extras = ["standard"], version = "^0.27.1" }
 sqlalchemy = "^2.0.26"
 pydantic = "^2.6.4"
 wikipedia = "^1.4.0"
-python-dotenv = "^1.0.1"
+python-dotenv = "^1.2.2"
 pytest-dotenv = "^0.5.2"
 alembic = "^1.13.1"
 psycopg2 = "^2.9.9"
@@ -82,7 +82,7 @@ optional = true
 [tool.poetry.group.setup.dependencies]
 python = "~3.11"
 inquirer = "3.2.4"
-python-dotenv = "1.0.1"
+python-dotenv = "1.2.2"
 cohere = "^5.0.2"
 sqlalchemy = "^2.0.26"
 fastapi = "0.115.5"
